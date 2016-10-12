@@ -13,4 +13,4 @@ url에 "javascript:/*...코드*/"와 같은 형식으로 자바스크립트를 �
 
 예제1 기능 해제
 
-    javascript:function removeXArea(){document.querySelectorAll(".removeArea").forEach(function(e){e.remove()})}function removeLine(e){for(var o=document.querySelectorAll(e),t=0;t<o.length;t++){var r=o[t];r.style.outline="",r.removeEventListener("mouseover",doHighlight),r.removeEventListener("mouseleave",noHighlight)}}function removeOutline(e){for(var o=e||["div","p","table","nav","li","footer"],t=0;t<o.length;t++)removeLine(o[t])}removeXArea(),removeOutline();
+    function removeXArea(){for(var e=document.querySelectorAll(".removeArea"),o=0;o<e.length;o++){var r=e[o].parentElement;r.removeChild(e[o])}}function removeLine(e){for(var o=document.querySelectorAll(e),r=0;r<o.length;r++){var t=o[r];t.style.outline="",t.removeEventListener("mouseover",doHighlight),t.removeEventListener("mouseleave",noHighlight)}}function removeOutline(e){for(var o=e||["div","p","table","nav","li","footer"],r=0;r<o.length;r++)removeLine(o[r])}removeXArea(),removeOutline();
