@@ -1,5 +1,4 @@
-## scriptlet :  Script + Applet
-url에 "javascript:/*...코드*/"와 같은 형식으로 자바스크립트를 사용할 수 있다.
+## Bookmarklet :  url에 "javascript:/*...코드*/"와 같은 형식으로 자바스크립트를 사용할 수 있다.
 
 ### 예제1 - 아래 코드를 북마크(즐겨찾기)에 등록
 
