@@ -1,8 +1,6 @@
 ## scriptlet :  Script + Applet
 url에 "javascript:/*...코드*/"와 같은 형식으로 자바스크립트를 사용할 수 있다.
 
-**IE에서는 구동되지 않습니다. **
-
 ### 예제1 - 아래 코드를 북마크(즐겨찾기)에 등록
 
 화면을 구성하는 element의 영역을 표시 및 삭제 가능하도록 하는 scriptlet
